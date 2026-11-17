@@ -1,13 +1,13 @@
 cask "multifactor" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.5.0"
-  sha256 arm:   "d67ca7770f44462390afade981c03a577aa6b2bb96bc71afd453ba19adb88d9e",
-         intel: "285952fdcd4bcc117f3d5a33f28869b3647337e7567a2fa9e23df5983c55f076"
+  version "1.5.2"
+  sha256 arm:   "7d5fe22616cbd587382bd722f4fed3283f3d35016679f87202c1e2cc1d22caa8",
+         intel: "84fc6f9a02f87bbbfe47315609cfa87c22680ecf13804000928e243d8438739c"
 
   url "https://downloads.multifactor.com/files/#{version}/Multifactor_#{version}_#{arch}.dmg"
   name "Multifactor"
-  desc "Account Manager for the Agentic Era"
+  desc "Share any online account with people and AI agents, just by sending a link"
   homepage "https://multifactor.com/"
 
   livecheck do
