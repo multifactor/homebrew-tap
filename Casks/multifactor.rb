@@ -1,9 +1,9 @@
 cask "multifactor" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.5.2"
-  sha256 arm:   "7d5fe22616cbd587382bd722f4fed3283f3d35016679f87202c1e2cc1d22caa8",
-         intel: "84fc6f9a02f87bbbfe47315609cfa87c22680ecf13804000928e243d8438739c"
+  version "1.6.0"
+  sha256 arm:   "84ec296bdec9dc4228050964aca52343c98f5f6c6b82633f4be1c70d67baf6ac",
+         intel: "12f65a99afbf1c0717ffd205de20666700c5deeffbf34dbf69aacd86698e6c8c"
 
   url "https://downloads.multifactor.com/files/#{version}/Multifactor_#{version}_#{arch}.dmg"
   name "Multifactor"
